@@ -215,6 +215,15 @@ def queue_item(kind, files, caption, when, first_comment="", cover=None, origin=
             sys.exit("File not found: {}".format(f))
         if f.suffix.lower() not in VIDEO_EXTS | IMAGE_EXTS:
             sys.exit("{}: use .mp4/.mov videos or .jpg/.png images".format(f))
+    # Logisch's ban (2 Dec 2026): the website try-on examples ex1/ex2/ex4 never go on social.
+    import banned_media
+    for f in files + ([Path(cover)] if cover else []):
+        if f.suffix.lower() in IMAGE_EXTS | VIDEO_EXTS:
+            hit = (banned_media.banned_match(f) if f.suffix.lower() in IMAGE_EXTS
+                   else banned_media.banned_video_match(f))
+            if hit:
+                sys.exit("{} is the banned website example {}; it must never be posted. "
+                         "Pick another image.".format(f, hit))
 
     if not kind:
         if len(files) > 1:
@@ -349,6 +358,11 @@ def post_item(client, item, key, workdir):
 
     decrypted = [unpack(f) for f in item["files"]]
     cover = unpack(item["cover"]) if item.get("cover") else None
+    import banned_media   # last-line guard, before anything is made public
+    for f, path in decrypted + ([cover] if cover else []):
+        hit = banned_media.banned_match(path) if f["ext"] == ".jpg" else banned_media.banned_video_match(path)
+        if hit:
+            raise RuntimeError("Blocked: contains the banned website example {}".format(hit))
     urls = publish_images(item, decrypted + ([cover] if cover else []))
 
     kind, caption = item["type"], item.get("caption", "")
