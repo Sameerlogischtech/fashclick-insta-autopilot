@@ -33,8 +33,9 @@
   "status": "posted"
  },
  "0ab7c4": {
-  "at": "2026-12-03T13:32:06+00:00",
-  "status": "posting"
+  "at": "2026-12-03T13:32:42+00:00",
+  "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+  "status": "failed"
  },
  "0b333d": {
   "at": "2026-11-08T13:02:24+00:00",
