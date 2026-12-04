@@ -202,6 +202,10 @@
   "permalink": "https://www.youtube.com/shorts/gfA9I6IuOrI",
   "status": "posted"
  },
+ "325af5": {
+  "at": "2026-12-04T04:32:06+00:00",
+  "status": "posting"
+ },
  "392afd": {
   "at": "2026-11-10T13:32:33+00:00",
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
