@@ -489,6 +489,10 @@
   "permalink": "https://www.facebook.com/reel/4576103529200245/",
   "status": "posted"
  },
+ "8c0236": {
+  "at": "2026-12-04T07:32:09+00:00",
+  "status": "posting"
+ },
  "8f6d52": {
   "at": "2026-11-13T13:32:17+00:00",
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
