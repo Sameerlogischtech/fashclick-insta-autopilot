@@ -277,6 +277,10 @@
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
   "status": "failed"
  },
+ "54582b": {
+  "at": "2026-12-06T07:31:40+00:00",
+  "status": "posting"
+ },
  "560fac": {
   "at": "2026-11-10T04:32:34+00:00",
   "media_id": "1091806533673151",
