@@ -32,6 +32,10 @@
   "permalink": "https://www.instagram.com/stories/vrittos_official/4035050761654233386",
   "status": "posted"
  },
+ "09af89": {
+  "at": "2026-12-07T13:32:46+00:00",
+  "status": "posting"
+ },
  "0ab7c4": {
   "at": "2026-12-03T13:32:42+00:00",
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
