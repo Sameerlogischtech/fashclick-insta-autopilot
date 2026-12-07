@@ -227,6 +227,10 @@
   "permalink": "https://www.instagram.com/stories/vaanicraft_official/4044472625391380076",
   "status": "posted"
  },
+ "33dc05": {
+  "at": "2026-12-07T13:31:44+00:00",
+  "status": "posting"
+ },
  "392afd": {
   "at": "2026-11-10T13:32:33+00:00",
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
