@@ -252,8 +252,11 @@
   "status": "failed"
  },
  "3bcad4": {
-  "at": "2026-12-08T07:32:20+00:00",
-  "status": "posting"
+  "at": "2026-12-08T07:33:14+00:00",
+  "first_comment": "posted (pin it in the app)",
+  "media_id": "18098976095170533",
+  "permalink": "https://www.instagram.com/p/DgreeD3IHCK/",
+  "status": "posted"
  },
  "3c19e4": {
   "at": "2026-11-09T04:32:25+00:00",
