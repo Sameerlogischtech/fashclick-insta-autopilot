@@ -637,6 +637,10 @@
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
   "status": "failed"
  },
+ "a705d8": {
+  "at": "2026-12-09T13:32:06+00:00",
+  "status": "posting"
+ },
  "abfc04": {
   "at": "2026-11-08T03:32:02+00:00",
   "media_id": "17914953168475834",
