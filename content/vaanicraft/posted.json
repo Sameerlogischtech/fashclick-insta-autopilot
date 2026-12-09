@@ -638,8 +638,11 @@
   "status": "failed"
  },
  "a705d8": {
-  "at": "2026-12-09T13:32:06+00:00",
-  "status": "posting"
+  "at": "2026-12-09T13:32:48+00:00",
+  "first_comment": "posted (pin it in the app)",
+  "media_id": "17895477660453616",
+  "permalink": "https://www.instagram.com/reel/DgusY3rg68p/",
+  "status": "posted"
  },
  "abfc04": {
   "at": "2026-11-08T03:32:02+00:00",
