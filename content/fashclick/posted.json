@@ -200,6 +200,10 @@
   "permalink": "",
   "status": "posted"
  },
+ "31eecc": {
+  "at": "2026-12-13T04:31:37+00:00",
+  "status": "posting"
+ },
  "3304ff": {
   "at": "2026-12-09T13:32:58+00:00",
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
