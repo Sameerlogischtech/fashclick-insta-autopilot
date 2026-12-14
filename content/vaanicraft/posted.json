@@ -719,6 +719,10 @@
   "error": "POST 17841424164059143/media failed: {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'ARDhCbQGOYwIJGLfUUfPN2p'}",
   "status": "failed"
  },
+ "a25066": {
+  "at": "2026-12-14T07:32:18+00:00",
+  "status": "posting"
+ },
  "a36420": {
   "at": "2026-11-22T04:31:59+00:00",
   "media_id": "1750712419753064",
