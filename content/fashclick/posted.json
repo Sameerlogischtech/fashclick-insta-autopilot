@@ -394,8 +394,9 @@
   "status": "posted"
  },
  "5d0854": {
-  "at": "2026-12-14T04:31:49+00:00",
-  "status": "posting"
+  "at": "2026-12-14T04:33:34+00:00",
+  "error": "FB video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+  "status": "failed"
  },
  "5f23d2": {
   "at": "2026-12-08T04:32:06+00:00",
