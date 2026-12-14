@@ -855,8 +855,9 @@
   "status": "posted"
  },
  "eb5331": {
-  "at": "2026-12-14T04:33:38+00:00",
-  "status": "posting"
+  "at": "2026-12-14T04:33:39+00:00",
+  "error": "POST 17841415886524642/media failed: {'message': \"Unsupported post request. Object with ID '17841415886524642' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", ",
+  "status": "failed"
  },
  "ec291f": {
   "at": "2026-11-10T13:33:01+00:00",
