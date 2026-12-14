@@ -78,8 +78,9 @@
   "status": "posted"
  },
  "132a04": {
-  "at": "2026-12-14T04:34:08+00:00",
-  "status": "posting"
+  "at": "2026-12-14T04:34:10+00:00",
+  "error": "POST 17841455792189212/media failed: {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'AIngamA9ayBVU7ooG56uKRX'}",
+  "status": "failed"
  },
  "13c3e1": {
   "at": "2026-11-17T13:31:41+00:00",
