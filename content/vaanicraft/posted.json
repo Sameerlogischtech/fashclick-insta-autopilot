@@ -715,8 +715,9 @@
   "status": "posted"
  },
  "a128f2": {
-  "at": "2026-12-14T04:33:11+00:00",
-  "status": "posting"
+  "at": "2026-12-14T04:33:14+00:00",
+  "error": "POST 17841424164059143/media failed: {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'ARDhCbQGOYwIJGLfUUfPN2p'}",
+  "status": "failed"
  },
  "a36420": {
   "at": "2026-11-22T04:31:59+00:00",
