@@ -980,6 +980,10 @@
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
   "status": "failed"
  },
+ "bf0098": {
+  "at": "2026-12-29T13:33:17+00:00",
+  "status": "posting"
+ },
  "c22b7f": {
   "at": "2026-11-24T07:32:40+00:00",
   "first_comment": "posted (pin it in the app)",
