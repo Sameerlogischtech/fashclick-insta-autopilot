@@ -802,6 +802,10 @@
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
   "status": "failed"
  },
+ "91fb64": {
+  "at": "2026-12-31T13:32:11+00:00",
+  "status": "posting"
+ },
  "92edba": {
   "at": "2026-11-04T04:36:30+00:00",
   "media_id": "17867938341675848",
