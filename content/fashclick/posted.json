@@ -74,6 +74,10 @@
   "error": "POST 17841415886524642/media failed: {'message': \"Unsupported post request. Object with ID '17841415886524642' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", ",
   "status": "failed"
  },
+ "105503": {
+  "at": "2027-01-01T07:32:27+00:00",
+  "status": "posting"
+ },
  "1070ef": {
   "at": "2026-11-05T07:31:49+00:00",
   "first_comment": "posted (pin it in the app)",
