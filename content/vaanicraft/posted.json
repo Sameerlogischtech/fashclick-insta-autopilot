@@ -823,6 +823,10 @@
   "permalink": "https://www.instagram.com/p/DghLQxzDcFU/",
   "status": "posted"
  },
+ "8def91": {
+  "at": "2027-01-02T04:32:29+00:00",
+  "status": "posting"
+ },
  "8f6d52": {
   "at": "2026-11-13T13:32:17+00:00",
   "error": "Video upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
